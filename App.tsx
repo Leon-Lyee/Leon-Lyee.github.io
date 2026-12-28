@@ -19,7 +19,7 @@ interface Project {
   description: string;
 }
 
-// --- Data（職務経歴書 2026年12月版と揃える） ---
+// --- Data（職務経歴書 2027年1月版と揃える） ---
 const experiences: Experience[] = [
   {
     id: 'exp0',
@@ -28,7 +28,7 @@ const experiences: Experience[] = [
     period: '2024.08 - 現在',
     description: '両親のサポートと並行して基本情報技術者試験に合格（2024.10）。2025年4月から生成AIの業務適用を学び、統制を組み込んだ業務ツールを自作・運用。',
     achievements: [
-      '領収書の自動読取・記帳ツール：APIコストを実測してモデルを選定、個人情報は自動マスキング',
+      '領収書の自動読取・記帳ツール：APIコストを実測してモデルを選定、登録した個人情報を送信前に自動で黒塗り（対象は必要に応じて追加可能）',
       '専門用語を「例え話＋操作できる図解」に変換するツール（日中英3言語）',
       'AIエージェントの運用ルール設計：人の役割、AIが確認なしで実行できる範囲、外部送信前のチェック',
       'ローカルLLM＋RAGを検証し、精度不足と判断して業務手順を読み込ませる方式（Skill）へ切り替え'
@@ -41,7 +41,7 @@ const experiences: Experience[] = [
     period: '2018.04 - 2024.07',
     description: 'ITGC（IT全般統制）の監査対応、海外拠点のIT立ち上げ、SaaS・業務システムの導入を担当。業務部門と運用方法を一緒に検討し、現場に定着するまで伴走。',
     achievements: [
-      'ITGC監査対応、海外子会社のIT監査（通訳・監査補助）',
+      'ITGC監査対応、中国グループ会社のIT統制担当（現地往査・規程の現地化・改善提案）',
       '上海オフィス移転：日中の関係6社を両言語で調整し、現地のIT実務を統括',
       'Notes DB移行：プロジェクトリーダーとして2案を経営層に提示し、約50DBを棚卸し・約45DBを移行、期限内に完了',
       '名刺管理（Sansan）のグループ導入：IT担当責任者としてセキュリティ要件を設計',
@@ -97,7 +97,7 @@ const projects: Project[] = [
     title: '領収書の自動読取・記帳ツール',
     role: '個人開発（2026〜）',
     tech: ['Claude API', 'Python', 'Data Masking'],
-    description: '写真・PDFから経費台帳（Excel）へ自動記帳。1枚あたりのAPIコスト（約3〜6円）を実測して精度とコストでモデルを選び、氏名・住所等は自動マスキングしてからAIへ送信。'
+    description: '写真・PDFから経費台帳（Excel）へ自動記帳。1枚あたりのAPIコスト（約3〜6円）を実測して精度とコストでモデルを選び、登録した個人情報は自動で黒塗りしてからAIへ送信。対象は必要に応じて追加可能。'
   },
   {
     id: 'p5',
@@ -111,7 +111,7 @@ const projects: Project[] = [
 const skills = [
   { category: 'Development', items: ['Claude API / Claude Code', 'Python', 'Java', 'SQL', 'PowerApps'] },
   { category: 'Infrastructure', items: ['Active Directory', 'Citrix VDI', 'Network', 'Microsoft 365', 'SharePoint'] },
-  { category: 'Management', items: ['IT Governance (ITGC / J-SOX)', 'Security Policy', 'Vendor Control', 'Project Leadership'] },
+  { category: 'Management', items: ['IT Governance (ITGC / J-SOX)', 'Information Security', 'Vendor Control', 'Project Leadership'] },
   { category: 'Languages', items: ['Japanese (JLPT N1)', 'Chinese (Native)', 'English (Reading)'] }
 ];
 
